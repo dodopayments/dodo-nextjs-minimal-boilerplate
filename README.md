@@ -16,7 +16,7 @@ A minimal Nextjs boilerplate for integrating [Dodo Payments](https://dodopayment
 
 Before you begin, make sure you have:
 
-- **Node.js 20.9+** (required for Next.js 16)
+- **Node.js 22+** (required by the Dodo Payments SDK)
 - **Dodo Payments account** (to access API and Webhook Keys from dashboard)
 
 ## Quick Start
